@@ -1,0 +1,425 @@
+/*--Base de mes pages--*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body{
+    min-height: 100vh;
+}
+
+/*--Declaration des variables--*/
+:root {
+    --vert: green;
+    --jaune: yellow;
+    --vertPages: rgba(117, 206, 117, 0.683);
+
+
+}
+
+/*--Espace entre mes différentes pages--*/
+section {
+    margin-bottom: 60px;
+}
+
+/*--Le corps de mes pages--*/
+
+
+#Accueil {
+    background-color: var(--vertPages);
+    min-height: 100pv;
+}
+
+/*-ENTETE--*/
+#Accueil header {
+    background-color: white;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+#Accueil,
+h1 {
+    color: white;
+}
+
+#Accueil nav {
+    color: rgba(35, 207, 35, 0.692);
+    transform: translateX(-100px);
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+#Accueil nav a {
+    color: rgb(44, 181, 39);
+    font-size: 20px;
+
+
+}
+
+#Accueil nav a:hover {
+    color: rgb(205, 231, 8);
+}
+
+.bande {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--vert);
+    height: 180px;
+}
+
+.texte {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h4 {
+    background-color: rgb(216, 216, 6);
+    color: black;
+    height: 20px;
+    width: 180px;
+    border-radius: 10px;
+    transform: translateX(20px) translateY(8px);
+}
+
+h5 {
+    background-color: rgb(216, 216, 6);
+    color: black;
+    height: 20px;
+    width: 200px;
+    border-radius: 10px;
+    transform: translateX(20px) translateY(8px);
+}
+
+.image1 {
+    transform: translateY(10px) translateX(-20px);
+    max-width: 100px;
+    object-fit: cover;
+}
+
+.deuxph {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    transform: translateY(5px);
+    object-fit: cover;
+
+
+}
+
+#Accueil img {
+    border-radius: 15px;
+}
+
+h3 {
+    color: white;
+    font-size: 15px;
+}
+
+.etapes {
+    color: black;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 25px;
+    transform: translateY(10px);
+
+}
+.etapes p{
+    margin: 0;
+}
+.etapes{
+    text-align: center;
+}
+
+.sinscrire {
+    display: flex;
+    justify-self: end;
+    background-color: rgb(248, 240, 12);
+    color: black;
+    height: auto;
+    width: auto;
+    border-radius: 10px;
+    transform: translateX(-10px) translateY(-10px);
+    font-size: 25px
+}
+
+.E1,
+.E2,
+.E3,
+.E4,
+.E5 {
+    background-color: var(--vert);
+    padding: auto;
+    margin: 25px;
+    border-radius: 15px;
+
+
+}
+
+
+
+/*--page de Menu--*/
+#Menu {
+    background-color: var(--vertPages)
+}
+
+
+
+#Menu h2 {
+    color: black;
+    font-size: 15px
+}
+
+#Menu h3 {
+    color: black;
+    display: flex;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+#Menu img {
+    height: 400px;
+    width: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+#Menu img a:hover {
+    color: rgb(198, 232, 8);
+}
+
+.imageMenu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+
+figcaption {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+}
+
+/*--toutes les autres page--*/
+button {
+    background-color: var(--vert);
+    display: flex;
+    flex-direction: row;
+    justify-self: end;
+    transform: translateX(-10px) translateY(-80px);
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 15px;
+    color: rgb(14, 15, 14);
+}
+
+h1 {
+
+    font-size: 30px;
+    background-color: var(--vert);
+    color: black;
+    padding: 5px;
+    width: fit-content;
+    margin: 10px;
+    transform: translateY(5px);
+    border-radius: 10px;
+}
+.dernièrepage{
+    background-color: white ;
+}
+
+section {
+    background-color: var(--vertPages);
+}
+
+.phvid {
+    margin-bottom: 30px;
+}
+
+.phvid img {
+    height: 460px;
+    width: 500px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+    display: block;
+
+
+}
+
+.phvid video {
+    height: 100%;
+    width: 750px;
+    max-width: 500px;
+    transform: translateY(-20px);
+}
+
+.phvid {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+}
+
+.boutonNav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    transform: translateY(40px) translateX(10px);
+}
+
+.liens {
+
+    padding: 50px;
+    line-height: 3;
+
+}
+
+footer {
+    background-color: var(--vert);
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
+
+
+footer p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+footer address {
+    font-style: normal;
+    margin-bottom: 10px;
+
+
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: O 10px;
+    font-weight: bold;
+
+}
+
+footer a:hover {
+    color: rgb(198, 232, 8);
+}
+
+
+/*--Adaptatio des écrans--*/
+@media screen and(max-width:1000px) {
+    #Accueil nav{
+        transform: none;
+        gap: 25px;
+    }
+    .deuxph,
+    .etapes,
+    .phvid{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+    .phvid video{
+        width: 100%;
+        max-width: 700px;
+        transform: none;
+    }
+    .phvid img{
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+    }
+    #Menu{
+        width:350px ;
+        height:320px ;
+    
+    }
+    .button{
+        font-size: 22px;
+        padding: 10px 20px;
+        border-radius: 15px;
+        border: none;
+        cursor: pointer;
+        white-space:nowrap;
+    }
+}
+
+/*--pour les petit écran--*/
+
+@media screen and (min-width:100px) and (max-width:600){
+    #Accueil header{
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    #accueil nav{
+        flex-direction: column;
+        transform: none;
+        gap: 12px;
+    }
+
+    .bande{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        align-items: center;
+        text-align: center;
+        gap:15px;
+
+    }
+
+    h4,
+    h5,
+    .image1{
+        transform: none;
+        padding: 0 auto;
+    }
+    #Menu img,
+    .phvid img,
+    .phvid video{
+        width: 90px;
+        max-width: 360px;
+        height: auto;
+        transform: auto;
+    }
+    .liens{
+        padding: 20px;
+    }
+    .boutonNav{
+        max-width: 150px;
+        max-height: 150px;
+
+    }
+    .button{
+        font-size: 15px;
+        padding: 8px 14px;
+        width: auto;
+        margin-right: 10px;
+    }
+}
+
