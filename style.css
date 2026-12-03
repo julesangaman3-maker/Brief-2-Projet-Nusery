@@ -15,9 +15,9 @@ body{
 
 /*--Declaration des variables--*/
 :root {
-    --vert: green;
+    --vert:#0D4E22;
     --jaune: yellow;
-    --vertPages: rgba(66, 109, 81, 0.377);
+    --vertPages: rgba(41, 219, 41, 0.459);
 
 
 }
@@ -200,9 +200,8 @@ h3 {
     border-radius: 15px;
 }
 
-#Menu img a:hover {
-    color: rgb(198, 232, 8);
-}
+
+
 
 .imageMenu {
     display: flex;
@@ -372,6 +371,7 @@ footer a:hover {
 @media screen and (min-width:100px) and (max-width:600){
     #Accueil header{
         flex-direction: column;
+        flex-wrap: wrap;
         height: auto;
         padding: 15px;
         gap: 15px;
@@ -423,3 +423,68 @@ footer a:hover {
     }
 }
 
+/*--Anomation de mon site--*/
+/*--Anomation de la page d'accueil--*/
+@keyframes fadeDow { 
+    from {opacity :0; translate : 0 -30px;} 
+    to { opacity: 1; translate: 0 0; }}
+#Accueil header { animation: fadeDow 0.7s ease-out both; }
+
+
+@keyframes fadeUp { 
+    from {opacity :0; translate : 0 30px;} 
+    to { opacity: 1; translate: 0 0; }}
+.texte h2 {animation: fadeUp 0.7s 0.2s ease-out both; }
+.texte h3 {animation: fadeUp 0.7s 0.4s ease-out both; }
+.texte h4 {animation: fadeUp 0.7s 0.6s ease-out both; }
+
+@keyframes zoomIn {
+    from{
+        opacity: 0; scale: 0.85;
+    }
+    to {
+        opacity: 1; scale: 1;
+    }
+}
+.image1{ animation: zoomIn 0.8s 0.4s ease-out both; }
+.deuxph  { animation: zoomIn 0.8s 0.6s ease-out both;}
+.deuxph  { animation-delay: 0.8s}
+
+
+.etapes p{animation:fadeUp 0.5s ease-out both; }
+.etapes p  :nth-of-type(1) { animation-delay : 1.0s; }
+.etapes p  :nth-of-type(2) { animation-delay : 1.15s;}
+.etapes p  :nth-of-type(3) { animation-delay : 1.3s; }
+.etapes p  :nth-of-type(4) { animation-delay : 1.45s; }
+.etapes p  :nth-of-type(5) { animation-delay : 1.6s; }
+
+
+/*--DOM --*/
+/*--boutton Accueil --*/
+body[data-taille="-1"] {zoom: 0.9;}
+body[data-taille="0"] {zoom: 1}
+body[data-taille="1"] {zoom:1.1}
+body[data-taille="2"] {zoom:1.2}
+
+.outils button.bouton {
+    display: flex;
+    transform: none;
+    justify-content: row;
+    font-size: 18px;
+    padding: O.4 rem 0.8rem;
+    color: black;
+    background: orange;
+    flex-direction: row;
+}
+.outils {
+    margin-right: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-direction: nowrap;
+    align-items: center;
+     gap: 10px;
+}
+
+.outils .bouton:hover{
+    background-color: rgba(10, 221, 31, 0.842)
+}
