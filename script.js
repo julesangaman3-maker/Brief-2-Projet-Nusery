@@ -20,8 +20,6 @@ boutonAgrandir.addEventListener("click", function  () {
 /*--Boutton mode lumière la page--*/
 const modeLumiere = document.querySelector("#modeLumiere");
  
-  modeLumiere.addEventListener("click", function() {
- })
 
 if (localStorage.getItem("mode")==="sombre") {
   document.body.classList.add("mode-sombre");
@@ -36,3 +34,16 @@ const estSombre = document.body.classList.contains("mode-sombre");
 localStorage.setItem("mode", estSombre ? "sombre" : "clair");
 modeLumiere.textContent=estSombre ? "clair" : "sombre"
 })
+
+
+/*--Animation sur toute les pages--*/
+document.querySelectorAll("section h1, section article, section figure").forEach((el) => {
+  new IntersectionObserver(([e], obs) => {
+    if (e.isIntersecting) {
+      el.animate([{ opacity: 0, translate: "0 40px" }, { opacity: 1, translate: "0 0" }], 700);
+      obs.connect();
+    }
+  }).observe(el);
+});
+
+

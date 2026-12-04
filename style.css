@@ -18,7 +18,7 @@ body{
 :root {
     --vert:#0D4E22;
     --jaune: yellow;
-    --vertPages: rgba(41, 219, 41, 0.459);
+    --vertPages: rgba(41, 219, 41, 0.484);
 
 
 }
@@ -26,8 +26,8 @@ body{
 /*--Espace entre mes différentes pages--*/
 section {
     margin-bottom: 60px;
+    background-color: var(--vertPages);
 }
-
 /*--Le corps de mes pages--*/
 
 
@@ -159,8 +159,8 @@ h3 {
     width: auto;
     border-radius: 10px;
     transform: translateX(-10px) translateY(-10px);
-    font-size: 25px
-    text-decoration-line:none ;
+    font-size: 25px;
+    text-decoration-line: none;
 }
 
 .E1,
@@ -261,9 +261,7 @@ h1 {
     background-color: white ;
 }
 
-section {
-    background-color: var(--vertPages);
-}
+
 
 .phvid {
     margin-bottom: 30px;
@@ -283,7 +281,7 @@ section {
     height: 100%;
     width: 750px;
     max-width: 500px;
-    transform: translateY(-20px);
+    transform: translateY(90px);
 }
 
 .phvid {
@@ -343,8 +341,8 @@ footer a:hover {
 }
 
 
-/*--Adaptatio des écrans--*/
-@media screen and(max-width:1000px) {
+/*--Adaptation des écrans--*/
+@media screen and(min-width:650px) and(max-width:1500px) {
     #Accueil nav{
         transform: none;
         gap: 25px;
@@ -405,7 +403,12 @@ footer a:hover {
         transform: none;
         gap: 12px;
     }
-
+.deuxph{
+      flex-direction: column;
+        transform: none;
+        gap: 12px;
+        flex-wrap: wrap;
+}
     .bande{
         flex-direction: column;
         height: auto;
@@ -453,8 +456,8 @@ footer a:hover {
         font-size: 0.9rem;
     }
 
-/*--Anomation de mon site--*/
-/*--Anomation de la page d'accueil--*/
+/*--Animation de mon site--*/
+/*--Animation de la page d'accueil--*/
 @keyframes fadeDow { 
     from {opacity :0; translate : 0 -30px;} 
     to { opacity: 1; translate: 0 0; }}
@@ -497,22 +500,6 @@ footer a:hover {
 
 button { transition: scale 0.2s ease-out, background-color 0.2s ease-out;}
 button:hover{scale:1.06; background-color: yellow;}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /*--DOM --*/
 /*--boutton Zoom --*/
