@@ -7,6 +7,7 @@
 html,body{
     width: 100%;
     overflow-x: hidden;
+    
 }
 
 body{
@@ -43,6 +44,7 @@ section {
     justify-content: space-between;
     align-items: center;
     height: 100px;
+    text-decoration-line:none ;
 }
 
 #Accueil,
@@ -56,11 +58,13 @@ h1 {
     display: flex;
     align-items: center;
     gap: 50px;
+    text-decoration-line:none ;
 }
 
 #Accueil nav a {
     color: rgb(44, 181, 39);
     font-size: 20px;
+    text-decoration-line:none ;
 
 
 }
@@ -74,6 +78,7 @@ h1 {
     justify-content: space-between;
     background-color: var(--vert);
     height: 180px;
+    text-decoration-line:none ;
 }
 
 .texte {
@@ -124,6 +129,7 @@ h5 {
 h3 {
     color: white;
     font-size: 15px;
+    text-decoration-line:none ;
 }
 
 .etapes {
@@ -134,6 +140,7 @@ h3 {
     flex-wrap: wrap;
     font-size: 25px;
     transform: translateY(10px);
+    text-decoration-line:none ;
 
 }
 .etapes p{
@@ -153,6 +160,7 @@ h3 {
     border-radius: 10px;
     transform: translateX(-10px) translateY(-10px);
     font-size: 25px
+    text-decoration-line:none ;
 }
 
 .E1,
@@ -172,14 +180,18 @@ h3 {
 
 /*--page de Menu--*/
 #Menu {
-    background-color: var(--vertPages)
+    background-color: var(--vertPages);
+    
 }
 
-
+#Menu h1{
+    text-decoration-line:none ;
+}
 
 #Menu h2 {
     color: black;
-    font-size: 15px
+    font-size: 15px;
+  
 }
 
 #Menu h3 {
@@ -190,6 +202,7 @@ h3 {
     justify-content: center;
     font-size: 20px;
     font-weight: bold;
+    text-decoration-line:none ;
 }
 
 
@@ -229,7 +242,8 @@ button {
     font-size: 25px;
     padding: 10px;
     border-radius: 15px;
-    color: rgb(14, 15, 14);
+    color: white;
+    text-decoration-line:none ;
 }
 
 h1 {
@@ -285,6 +299,7 @@ section {
     flex-direction: row;
     justify-content: space-between;
     transform: translateY(40px) translateX(10px);
+   
 }
 
 .liens {
@@ -365,6 +380,14 @@ footer a:hover {
         white-space:nowrap;
     }
 }
+#modeLumiere,
+.outils {
+        top: 8px;
+        right: 8px;
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+  
 
 /*--pour les petit écran--*/
 
@@ -422,6 +445,13 @@ footer a:hover {
         margin-right: 10px;
     }
 }
+#modeLumiere,
+.outils {
+        top: 8px;
+        right: 8px;
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
 
 /*--Anomation de mon site--*/
 /*--Anomation de la page d'accueil--*/
@@ -458,9 +488,34 @@ footer a:hover {
 .etapes p  :nth-of-type(4) { animation-delay : 1.45s; }
 .etapes p  :nth-of-type(5) { animation-delay : 1.6s; }
 
+/*--Animation de la page Menu--*/
+.imageMenu img {transition: scale 0.4s ease-out, box-shadow 0.4s ease-out; }
+.imageMenu figure :hover img {
+    scale: 1.05;
+    box-shadow: 0 12px 25px rgb(145, 176, 100);
+}
+
+button { transition: scale 0.2s ease-out, background-color 0.2s ease-out;}
+button:hover{scale:1.06; background-color: yellow;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /*--DOM --*/
-/*--boutton Accueil --*/
+/*--boutton Zoom --*/
 body[data-taille="-1"] {zoom: 0.9;}
 body[data-taille="0"] {zoom: 1}
 body[data-taille="1"] {zoom:1.1}
@@ -488,3 +543,74 @@ body[data-taille="2"] {zoom:1.2}
 .outils .bouton:hover{
     background-color: rgba(10, 221, 31, 0.842)
 }
+
+
+
+
+
+/*--boutton mode lumière --*/
+#modeLumiere{
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color:red ;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    z-index: 1;
+    transform: none;
+}
+#modeLumiere:hover{
+background: #19c119;
+}
+
+#modeLumiere:active{
+    transform: scale(0.95);
+}
+body.mode-sombre {
+    background-color: rgb(18, 18, 18);
+    color: #eee;
+}
+
+
+body.mode-sombre section {
+    background-color: rgb(30, 43, 30);     
+}
+
+body.mode-sombre #Accueil header {
+    background-color: rgb(211, 207, 207);
+}
+
+body.mode-sombre #Menu h2,
+body.mode-sombre #Menu h3,
+body.mode-sombre figcaption {
+    color: rgb(238, 238, 238);
+}
+
+body.mode-sombre .etapes {
+    color: rgb(238, 238, 238);
+}
+
+body.mode-sombre .dernièrepage {
+    background-color: rgb(18, 18, 18);
+}
+
+body.mode-sombre .liens a {
+    color: rgb(143, 224, 143);
+}
+
+.boutonNav.mode-sombre{
+    color: white;
+}
+
+#modeLumiere,
+.outils {
+        top: 8px;
+        right: 8px;
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
