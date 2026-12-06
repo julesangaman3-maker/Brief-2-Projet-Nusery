@@ -4,23 +4,38 @@
     padding: 0;
     box-sizing: border-box;
 }
-html,body{
+
+html,
+body {
     width: 100%;
     overflow-x: hidden;
-    
+    scroll-behavior: smooth;
 }
 
-body{
+body {
     min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: #1b2a1f;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
 /*--Declaration des variables--*/
 :root {
-    --vert:#0D4E22;
-    --jaune: yellow;
-    --vertPages: rgba(41, 219, 41, 0.484);
-
-
+    --vert: #0D4E22;
+    --jaune: #f5c518;
+    --vertPages: #eaf4ec;
 }
 
 /*--Espace entre mes différentes pages--*/
@@ -28,139 +43,158 @@ section {
     margin-bottom: 60px;
     background-color: var(--vertPages);
 }
-/*--Le corps de mes pages--*/
 
-
-#Accueil {
-    background-color: var(--vertPages);
-    min-height: 100pv;
+/*--Titres--*/
+h1 {
+    font-size: 30px;
+    background-color: var(--vert);
+    color: white;
+    padding: 5px 20px;
+    width: fit-content;
+    margin: 15px;
+    border-radius: 10px;
 }
 
-/*-ENTETE--*/
+h3 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+h4,
+h5 {
+    background-color: var(--jaune);
+    color: black;
+    width: fit-content;
+    padding: 3px 14px;
+    margin-left: 20px;
+    margin-top: 5px;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+/*--Boutons--*/
+button {
+    display: flex;
+    justify-self: end;
+    font-size: 22px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--vert);
+    color: white;
+    cursor: pointer;
+    transition: scale 0.2s ease-out, background-color 0.2s ease-out;
+}
+
+button:hover {
+    scale: 1.06;
+    background-color: var(--jaune);
+    color: black;
+}
+
+/*--Page d'accueil--*/
+#Accueil {
+    min-height: 100vh;
+}
+
+/*-Entete--*/
 #Accueil header {
     background-color: white;
     display: flex;
     flex-flow: row wrap;
     justify-content: space-between;
     align-items: center;
-    height: 100px;
-    text-decoration-line:none ;
-}
-
-#Accueil,
-h1 {
-    color: white;
+    gap: 15px;
+    min-height: 100px;
+    padding: 10px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
 #Accueil nav {
-    color: rgba(35, 207, 35, 0.692);
-    transform: translateX(-100px);
     display: flex;
     align-items: center;
-    gap: 50px;
-    text-decoration-line:none ;
+    flex-wrap: wrap;
+    gap: 40px;
 }
 
 #Accueil nav a {
-    color: rgb(44, 181, 39);
+    color: var(--vert);
     font-size: 20px;
-    text-decoration-line:none ;
-
-
+    font-weight: 500;
 }
 
 #Accueil nav a:hover {
-    color: rgb(205, 231, 8);
+    color: #2e8b47;
+    text-decoration: underline var(--jaune) 3px;
+    text-underline-offset: 6px;
 }
 
+/*--Bande verte de présentation--*/
 .bande {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    min-height: 180px;
+    padding: 20px 30px;
     background-color: var(--vert);
-    height: 180px;
-    text-decoration-line:none ;
 }
 
 .texte {
     color: white;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-}
-
-h4 {
-    background-color: rgb(216, 216, 6);
-    color: black;
-    height: 20px;
-    width: 180px;
-    border-radius: 10px;
-    transform: translateX(20px) translateY(8px);
-}
-
-h5 {
-    background-color: rgb(216, 216, 6);
-    color: black;
-    height: 20px;
-    width: 200px;
-    border-radius: 10px;
-    transform: translateX(20px) translateY(8px);
+    gap: 15px;
 }
 
 .image1 {
-    transform: translateY(10px) translateX(-20px);
     max-width: 100px;
     object-fit: cover;
+    flex-grow: 1;
 }
 
 .deuxph {
     display: flex;
     flex-direction: row-reverse;
     justify-content: space-around;
-    transform: translateY(5px);
-    object-fit: cover;
-
-
+    gap: 20px;
+    flex-grow: 1;
+    padding-top: 5px;
 }
 
 #Accueil img {
     border-radius: 15px;
 }
 
-h3 {
-    color: white;
-    font-size: 15px;
-    text-decoration-line:none ;
-}
-
+/*--Les étapes--*/
 .etapes {
     color: black;
     display: flex;
     justify-content: center;
     gap: 15px;
     flex-wrap: wrap;
+    padding: 20px;
     font-size: 25px;
-    transform: translateY(10px);
-    text-decoration-line:none ;
+    text-align: center;
+    padding-top: 15px;
+
 
 }
-.etapes p{
-    margin: 0;
-}
-.etapes{
-    text-align: center;
+
+.fleche{
+   font-size: 150%;
+   transform: translateY(25px);
 }
 
 .sinscrire {
     display: flex;
     justify-self: end;
-    background-color: rgb(248, 240, 12);
+    margin: 10px 20px 10px auto;
+    padding: 10px 24px;
+    background-color: var(--jaune);
     color: black;
-    height: auto;
-    width: auto;
     border-radius: 10px;
-    transform: translateX(-10px) translateY(-10px);
     font-size: 25px;
-    text-decoration-line: none;
 }
 
 .E1,
@@ -169,52 +203,32 @@ h3 {
 .E4,
 .E5 {
     background-color: var(--vert);
-    padding: auto;
+    color: white;
+    padding: 20px;
     margin: 25px;
     border-radius: 15px;
-
-
 }
-
-
 
 /*--page de Menu--*/
-#Menu {
-    background-color: var(--vertPages);
-    
-}
-
-#Menu h1{
-    text-decoration-line:none ;
-}
-
 #Menu h2 {
     color: black;
     font-size: 15px;
-  
 }
 
 #Menu h3 {
     color: black;
     display: flex;
-    display: flex;
-    flex-direction: row;
     justify-content: center;
     font-size: 20px;
     font-weight: bold;
-    text-decoration-line:none ;
 }
 
-
 #Menu img {
-    height: 400px;
     width: 450px;
+    height: 400px;
     object-fit: cover;
     border-radius: 15px;
 }
-
-
-
 
 .imageMenu {
     display: flex;
@@ -223,98 +237,64 @@ h3 {
     justify-content: center;
     align-items: center;
     gap: 50px;
+    padding: 20px;
 }
-
 
 figcaption {
     display: flex;
     justify-content: center;
+    padding-top: 10px;
     font-size: 20px;
 }
 
 /*--toutes les autres page--*/
-button {
-    background-color: var(--vert);
-    display: flex;
-    flex-direction: row;
-    justify-self: end;
-    transform: translateX(-10px) translateY(-80px);
-    font-size: 25px;
-    padding: 10px;
-    border-radius: 15px;
-    color: white;
-    text-decoration-line:none ;
-}
-
-h1 {
-
-    font-size: 30px;
-    background-color: var(--vert);
-    color: black;
-    padding: 5px;
-    width: fit-content;
-    margin: 10px;
-    transform: translateY(5px);
-    border-radius: 10px;
-}
-.dernièrepage{
-    background-color: white ;
-}
-
-
-
-.phvid {
-    margin-bottom: 30px;
-}
-
-.phvid img {
-    height: 460px;
-    width: 500px;
-    border-radius: 50px;
-    margin-bottom: 30px;
-    display: block;
-
-
-}
-
-.phvid video {
-    height: 100%;
-    width: 750px;
-    max-width: 500px;
-    transform: translateY(90px);
+.dernièrepage {
+    background-color: white;
 }
 
 .phvid {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
+    align-items: center;
     flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
 
+.phvid img {
+    width: 500px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.phvid video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
 }
 
 .boutonNav {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    transform: translateY(40px) translateX(10px);
-   
+    gap: 15px;
+    padding: 10px 20px;
 }
 
 .liens {
-
-    padding: 50px;
-    line-height: 3;
-
+    padding: 40px 50px;
+    line-height: 2.5;
 }
 
 footer {
     background-color: var(--vert);
     color: white;
     text-align: center;
-    padding: 15px;
-
+    padding: 40px 15px;
 }
-
 
 footer p {
     margin: 0;
@@ -324,260 +304,267 @@ footer p {
 footer address {
     font-style: normal;
     margin-bottom: 10px;
-
-
 }
 
 footer a {
     color: white;
-    text-decoration: none;
-    margin: O 10px;
+    margin: 0 10px;
     font-weight: bold;
-
 }
 
 footer a:hover {
-    color: rgb(198, 232, 8);
+    color: var(--jaune);
 }
 
-
 /*--Adaptation des écrans--*/
-@media screen and(min-width:650px) and(max-width:1500px) {
-    #Accueil nav{
-        transform: none;
+@media screen and (max-width: 1100px) {
+    #Accueil nav {
         gap: 25px;
     }
+
     .deuxph,
     .etapes,
-    .phvid{
+    .phvid {
         flex-wrap: wrap;
         justify-content: center;
         gap: 25px;
     }
-    .phvid video{
-        width: 100%;
-        max-width: 700px;
-        transform: none;
-    }
-    .phvid img{
+
+    .phvid img {
         width: 100%;
         max-width: 450px;
         height: auto;
     }
-    #Menu{
-        width:350px ;
-        height:320px ;
-    
-    }
-    .button{
-        font-size: 22px;
-        padding: 10px 20px;
-        border-radius: 15px;
-        border: none;
-        cursor: pointer;
-        white-space:nowrap;
+
+    .phvid video {
+        max-width: 700px;
     }
 }
-#modeLumiere,
-.outils {
-        top: 8px;
-        right: 8px;
-        padding: 6px 12px;
-        font-size: 0.9rem;
-    }
-  
 
 /*--pour les petit écran--*/
-
-@media screen and (min-width:100px) and (max-width:600){
-    #Accueil header{
+@media screen and (max-width: 600px) {
+    #Accueil header {
         flex-direction: column;
-        flex-wrap: wrap;
-        height: auto;
         padding: 15px;
         gap: 15px;
     }
 
-    #accueil nav{
+    #Accueil nav {
         flex-direction: column;
-        transform: none;
         gap: 12px;
     }
-.deuxph{
-      flex-direction: column;
-        transform: none;
-        gap: 12px;
-        flex-wrap: wrap;
-}
-    .bande{
-        flex-direction: column;
-        height: auto;
-        padding: 20px;
-        align-items: center;
-        text-align: center;
-        gap:15px;
 
+    .deuxph {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .bande {
+        flex-direction: column;
+        min-height: auto;
+        padding: 20px;
+        text-align: center;
+        gap: 15px;
     }
 
     h4,
-    h5,
-    .image1{
-        transform: none;
-        padding: 0 auto;
+    h5 {
+        margin-left: 0;
     }
+
     #Menu img,
     .phvid img,
-    .phvid video{
-        width: 90px;
+    .phvid video {
+        width: 100%;
         max-width: 360px;
         height: auto;
-        transform: auto;
     }
-    .liens{
+
+    .liens {
         padding: 20px;
     }
-    .boutonNav{
-        max-width: 150px;
-        max-height: 150px;
 
+    .boutonNav {
+        flex-wrap: wrap;
+        justify-content: center;
     }
-    .button{
-        font-size: 15px;
+
+    button {
+        font-size: 16px;
         padding: 8px 14px;
-        width: auto;
-        margin-right: 10px;
     }
 }
-#modeLumiere,
-.outils {
-        top: 8px;
-        right: 8px;
-        padding: 6px 12px;
-        font-size: 0.9rem;
-    }
 
 /*--Animation de mon site--*/
 /*--Animation de la page d'accueil--*/
-@keyframes fadeDow { 
-    from {opacity :0; translate : 0 -30px;} 
-    to { opacity: 1; translate: 0 0; }}
-#Accueil header { animation: fadeDow 0.7s ease-out both; }
-
-
-@keyframes fadeUp { 
-    from {opacity :0; translate : 0 30px;} 
-    to { opacity: 1; translate: 0 0; }}
-.texte h2 {animation: fadeUp 0.7s 0.2s ease-out both; }
-.texte h3 {animation: fadeUp 0.7s 0.4s ease-out both; }
-.texte h4 {animation: fadeUp 0.7s 0.6s ease-out both; }
-
-@keyframes zoomIn {
-    from{
-        opacity: 0; scale: 0.85;
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        translate: 0 -30px;
     }
+
     to {
-        opacity: 1; scale: 1;
+        opacity: 1;
+        translate: 0 0;
     }
 }
-.image1{ animation: zoomIn 0.8s 0.4s ease-out both; }
-.deuxph  { animation: zoomIn 0.8s 0.6s ease-out both;}
-.deuxph  { animation-delay: 0.8s}
 
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        translate: 0 30px;
+    }
 
-.etapes p{animation:fadeUp 0.5s ease-out both; }
-.etapes p  :nth-of-type(1) { animation-delay : 1.0s; }
-.etapes p  :nth-of-type(2) { animation-delay : 1.15s;}
-.etapes p  :nth-of-type(3) { animation-delay : 1.3s; }
-.etapes p  :nth-of-type(4) { animation-delay : 1.45s; }
-.etapes p  :nth-of-type(5) { animation-delay : 1.6s; }
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        scale: 0.85;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+#Accueil header {
+    animation: fadeDown 0.7s ease-out both;
+}
+
+.texte h2 {
+    animation: fadeUp 0.7s 0.2s ease-out both;
+}
+
+.texte h3 {
+    animation: fadeUp 0.7s 0.4s ease-out both;
+}
+
+.texte h4 {
+    animation: fadeUp 0.7s 0.6s ease-out both;
+}
+
+.image1 {
+    animation: zoomIn 0.8s 0.4s ease-out both;
+}
+
+.deuxph {
+    animation: zoomIn 0.8s 0.8s ease-out both;
+}
+
+.etapes p {
+    animation: fadeUp 0.5s ease-out both;
+}
+
+.etapes p:nth-of-type(1) {
+    animation-delay: 1.0s;
+}
+
+.etapes p:nth-of-type(2) {
+    animation-delay: 1.15s;
+}
+
+.etapes p:nth-of-type(3) {
+    animation-delay: 1.3s;
+}
+
+.etapes p:nth-of-type(4) {
+    animation-delay: 1.45s;
+}
+
+.etapes p:nth-of-type(5) {
+    animation-delay: 1.6s;
+}
 
 /*--Animation de la page Menu--*/
-.imageMenu img {transition: scale 0.4s ease-out, box-shadow 0.4s ease-out; }
-.imageMenu figure :hover img {
+.imageMenu img {
+    transition: scale 0.4s ease-out, box-shadow 0.4s ease-out;
+}
+
+.imageMenu figure:hover img {
     scale: 1.05;
     box-shadow: 0 12px 25px rgb(145, 176, 100);
 }
 
-button { transition: scale 0.2s ease-out, background-color 0.2s ease-out;}
-button:hover{scale:1.06; background-color: yellow;}
-
 /*--DOM --*/
 /*--boutton Zoom --*/
 body[data-taille="-1"] {zoom: 0.9;}
-body[data-taille="0"] {zoom: 1}
-body[data-taille="1"] {zoom:1.1}
-body[data-taille="2"] {zoom:1.2}
+
+body[data-taille="0"] {zoom: 1;}
+
+body[data-taille="1"] { zoom: 1.1;}
+
+body[data-taille="2"] {zoom: 1.2;}
+
+.outils {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+}
 
 .outils button.bouton {
-    display: flex;
-    transform: none;
-    justify-content: row;
     font-size: 18px;
-    padding: O.4 rem 0.8rem;
+    padding: 0.4rem 0.9rem;
     color: black;
     background: orange;
-    flex-direction: row;
-}
-.outils {
-    margin-right: 20px;
-    display: flex;
-    flex-direction: row;
-    flex-direction: nowrap;
-    align-items: center;
-     gap: 10px;
 }
 
-.outils .bouton:hover{
-    background-color: rgba(10, 221, 31, 0.842)
+.outils .bouton:hover {
+    background-color: rgba(10, 221, 31, 0.842);
 }
-
-
-
-
 
 /*--boutton mode lumière --*/
-#modeLumiere{
+#modeLumiere {
     position: fixed;
-    top: 16px;
+    bottom: 16px;
     right: 16px;
+    z-index: 1000;
     padding: 10px 18px;
-    border-radius: 8px;
-    background-color:red ;
+    border-radius: 25px;
+    background-color: var(--vert);
     color: white;
-    font-size: 1rem;
+    font-size: 16px;
     font-weight: bold;
-    cursor: pointer;
-    transition: background 0.2s, transform 0.1s;
-    z-index: 1;
-    transform: none;
-}
-#modeLumiere:hover{
-background: #19c119;
 }
 
-#modeLumiere:active{
-    transform: scale(0.95);
+#modeLumiere:hover {
+    background-color: var(--jaune);
+    color: black;
 }
+
+#modeLumiere:active {
+    scale: 0.95;
+}
+
+/*--Mode sombre--*/
 body.mode-sombre {
     background-color: rgb(18, 18, 18);
     color: #eee;
 }
 
-
 body.mode-sombre section {
-    background-color: rgb(30, 43, 30);     
+    background-color: rgb(40, 70, 45);
 }
 
 body.mode-sombre #Accueil header {
-    background-color: rgb(211, 207, 207);
+    background-color: rgb(30, 30, 30);
+}
+
+body.mode-sombre #Accueil nav a {
+    color: rgb(143, 224, 143);
 }
 
 body.mode-sombre #Menu h2,
 body.mode-sombre #Menu h3,
-body.mode-sombre figcaption {
-    color: rgb(238, 238, 238);
-}
-
+body.mode-sombre figcaption,
 body.mode-sombre .etapes {
     color: rgb(238, 238, 238);
 }
@@ -590,14 +577,6 @@ body.mode-sombre .liens a {
     color: rgb(143, 224, 143);
 }
 
-.boutonNav.mode-sombre{
+.boutonNav.mode-sombre {
     color: white;
 }
-
-#modeLumiere,
-.outils {
-        top: 8px;
-        right: 8px;
-        padding: 6px 12px;
-        font-size: 0.9rem;
-    }
